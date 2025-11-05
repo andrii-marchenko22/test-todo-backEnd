@@ -1,0 +1,17 @@
+//.gitignore
+
+/node_modules
+
+.env
+
+.vscode
+.DS_Store
+.idea
+
+
+# SQLite database
+database.sqlite
+
+
+/uploads/*
+/temp/*

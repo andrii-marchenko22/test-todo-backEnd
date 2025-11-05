@@ -1,0 +1,45 @@
+{
+  "name": "test-todo-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint src/**/*.js",
+    "start": "node ./src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrii-marchenko22/test-todo-backEnd.git"
+  },
+  "keywords": [],
+  "author": "Andrew Marchenko <marchenko22andrey@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/andrii-marchenko22/test-todo-backEnd/issues"
+  },
+  "homepage": "https://github.com/andrii-marchenko22/test-todo-backEnd#readme",
+  "devDependencies": {
+    "msw": "^2.11.6",
+    "nodemon": "^3.1.10",
+    "pino-pretty": "^13.1.2"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.0",
+    "http-errors": "^2.0.0",
+    "joi": "^18.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "pino": "^10.1.0",
+    "pino-http": "^11.0.0",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  }
+}
